@@ -1,0 +1,6 @@
+# Never commit credentials
+.streamlit/secrets.toml
+secrets.toml
+.env
+__pycache__/
+*.pyc
